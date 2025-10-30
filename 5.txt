@@ -1,0 +1,7 @@
+               |00| SET R0 , 0x0F
+               |02| SET R1 , 0x00
+               |04| SET R2 , 0x01
+main_sumatoria |06| ADD R1 , R0
+               |08| SUB R0 , R2
+          halt |0a| JZ halt
+               |0c| JMP main_sumatoria

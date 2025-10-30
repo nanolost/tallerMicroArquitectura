@@ -1,0 +1,8 @@
+seteo |00| SET R0 , 0x47
+      |02| SET R1 , 0xD8
+      |04| SET R2 , 0x67
+      |06| JMP mix
+ halt |08| JMP halt
+  mix |0a| MIX R0 , R1
+      |0c| SUB R0 , R2
+      |0e| JZ halt

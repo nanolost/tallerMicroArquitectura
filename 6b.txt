@@ -1,0 +1,8 @@
+seteo |00| SET R0 , 0xFF
+      |02| SET R1 , 0xFF
+resta |04| SUB R1 , R0
+      |06| NEG R1 , 0xFF
+      |08| JZ suma
+ halt |0a| JMP halt
+ suma |0c| ADD R0 , R1
+      |0e| JZ halt

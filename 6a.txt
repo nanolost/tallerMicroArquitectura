@@ -1,0 +1,7 @@
+seteo |00| SET R0 , 0x0F
+      |02| SET R1 , 0x10
+ main |04| SIG R0
+      |06| SUB R1 , R0
+      |08| SIG R0
+      |0a| JZ main
+ halt |0c| JMP halt
